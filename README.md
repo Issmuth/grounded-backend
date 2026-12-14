@@ -2,8 +2,6 @@
 
 Express.js backend server with PostgreSQL and Firebase Authentication for the Grounded mobile application.
 
-> **👋 New here?** Start with **[GET_STARTED.md](./GET_STARTED.md)** to choose your learning path!
-
 ## Features
 
 - **Express.js** - Fast, unopinionated web framework
@@ -22,10 +20,6 @@ Express.js backend server with PostgreSQL and Firebase Authentication for the Gr
 - Node.js (LTS version recommended)
 - PostgreSQL database
 - Firebase project with Admin SDK credentials
-
-## Quick Start
-
-**New to this project?** See [QUICKSTART.md](../helper_docs/backend/QUICKSTART.md) for a 10-minute setup guide.
 
 ## Installation
 
